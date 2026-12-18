@@ -405,10 +405,11 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 
 /* ---------- educación ---------- */
 .edu-hero { padding: clamp(110px, 18vh, 170px) 0 clamp(32px, 6vh, 56px); }
-.edu-hero .wrap { max-width: 50rem; }
+/* El contenedor usa el mismo ancho (.wrap) que el resto de la página para que el borde izquierdo
+   coincida con las secciones de abajo; el ancho de lectura se limita en el texto, no en el contenedor. */
+.edu-hero h1 { max-width: 20ch; }
 .edu-hero .lead { max-width: 64ch; margin-top: 20px; color: var(--ink); }
 .edu-partner { padding: clamp(24px, 5vh, 48px) 0 clamp(48px, 7vh, 80px); }
-.edu-partner .wrap { max-width: 50rem; }
 .edu-partner-row { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
 .edu-partner-row img { height: 56px; width: auto; }
 .edu-partner-row .lead { text-align: justify; }
