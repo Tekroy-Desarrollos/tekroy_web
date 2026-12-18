@@ -101,7 +101,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Comunicaciones",
-              "description": "Integración con las redes y protocolos que ya usas, para que el dato llegue a tu plataforma y no a una isla aparte."
+              "description": "Integración con las redes y protocolos que ya usas, para que el dato llegue a tu plataforma."
             }
           },
           {
@@ -140,7 +140,7 @@
           "name": "¿Pueden programar sobre hardware que no diseñaron ustedes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí, siempre que tengamos acceso a la documentación o podamos levantarla. Es un pedido frecuente: la placa está bien, lo que falta es la lógica."
+            "text": "Sí, siempre que tengamos acceso a la documentación o podamos levantarla. Con frecuencia nos piden darle nueva lógica a equipos que ya funcionan."
           }
         },
         {
@@ -148,7 +148,7 @@
           "name": "¿Con qué protocolos trabajan?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "LoRa y LoRaWAN, LTE y LTE-M, Modbus RTU y TCP, MQTT, además de los buses habituales a nivel de placa. Si tu plataforma usa otro, lo evaluamos."
+            "text": "Nos adaptamos a cualquier protocolo. Ya tenemos experiencia con LoRa y LoRaWAN, LTE y LTE-M, Modbus RTU y TCP y MQTT, además de los buses habituales a nivel de placa."
           }
         },
         {
@@ -156,15 +156,7 @@
           "name": "¿Qué autonomía se puede lograr con batería?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende de cuánto hay que medir y cada cuánto transmitir. Esa es justamente la conversación de diseño: definir la frecuencia mínima que te sirve y optimizar el consumo alrededor de eso."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Entregan el código fuente?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí, el desarrollo contratado se entrega documentado y es del cliente."
+            "text": "Se pueden lograr días, meses o años, según cuánto haya que medir y cada cuánto transmitir. Definimos contigo la frecuencia mínima que te sirve y optimizamos el consumo en torno a eso."
           }
         },
         {
@@ -184,14 +176,14 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=37">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=53">
 </head>
 <body>
 
 <div class="topbar-wrap">
   <header class="topbar">
-    <a class="wordmark" href="index.html"><img src="assets/Logos_Tekroy/tekroy_pequeño.png" alt="Tekroy" height="22"></a>
+    <a class="wordmark" href="index.html"><img src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy" height="17"></a>
     <nav>
       <a href="index.html#servicios">Servicios</a>
       <a href="index.html#soluciones">Soluciones</a>
@@ -229,7 +221,7 @@
     <div data-reveal>
       <span class="eyebrow">Servicio</span>
       <h1 class="display">Desarrollo de firmware y software embebido</h1>
-      <p class="lead">El hardware pone los sensores. El firmware decide qué hacer con lo que miden, cuándo despertar, a quién avisar y cuánta batería gastar en el intento.</p>
+      <p class="lead">Programamos el firmware que define qué hace el equipo con lo que mide: cuándo transmitir, cuándo avisar y cuánta batería gastar.</p>
       <div class="actions"><a class="button" href="#contacto-servicio">Conversemos tu proyecto<span class="icon">↗</span></a></div>
     </div>
   </div>
@@ -243,9 +235,8 @@
     </div></div>
     <div class="svc-problema" data-reveal>
       <h2 class="head">Un equipo que mide bien y aun así no sirve</h2>
-      <p class="lead">El sensor entrega el dato correcto, pero nadie lo ve. No llega al sistema que ya usas, o llega en un formato que no entiende. O llega, pero el equipo se quedó sin batería en tres semanas porque transmite cada cinco minutos algo que cambia cada seis horas.</p>
-      <p class="lead">Esos no son problemas de hardware. Son decisiones de firmware: cada cuánto despertar, qué guardar cuando se cae el enlace, cómo reintentar sin vaciar la batería, qué hacer cuando el dato viene fuera de rango.</p>
-      <p class="lead">Programamos esa capa, tanto en equipos que diseñamos nosotros como en hardware que ya tienes.</p>
+      <p class="lead">El sensor entrega el dato correcto, pero no llega a tu sistema, o llega en un formato que no entiende, o la batería dura tres semanas.</p>
+      <p class="lead">Todo eso se resuelve en el firmware. Lo programamos tanto en equipos que diseñamos nosotros como en hardware que ya tienes.</p>
       <div class="tags intro-tags"><span>C / C++</span><span>FreeRTOS</span><span>LoRa / LoRaWAN</span><span>LTE</span><span>Modbus</span><span>MQTT</span><span>Bajo consumo</span></div>
     </div>
   </div>
@@ -267,7 +258,7 @@
       </div></div>
       <div class="bezel item-2" data-reveal><div class="bezel-inner b-card">
         <h3>Comunicaciones</h3>
-        <p>Integración con las redes y protocolos que ya usas, para que el dato llegue a tu plataforma y no a una isla aparte.</p>
+        <p>Integración con las redes y protocolos que ya usas, para que el dato llegue a tu plataforma.</p>
         <div class="tags"><span>LoRaWAN</span><span>LTE</span><span>Modbus</span><span>MQTT</span></div>
       </div></div>
       <div class="bezel item-3" data-reveal><div class="bezel-inner b-card">
@@ -289,6 +280,44 @@
   </div>
 </section>
 
+<!-- VERSIONADO -->
+<section class="intro versionado">
+  <div class="wrap">
+    <div class="svc-problema" data-reveal>
+      <span class="eyebrow">Versionado</span>
+      <h2 class="head">Firmware versionado y documentado</h2>
+      <p class="lead">Cada versión del firmware queda en repositorios privados, con el registro de lo que cambió y por qué.</p>
+      <p class="lead">Nos hacemos cargo de mantener la documentación al día con cada cambio.</p>
+      <div class="intro-tags"><span>Repositorios privados</span><span>Control de versiones</span><span>Documentación al día</span></div>
+    </div>
+    <div class="bezel intro-art vc-art" data-reveal><div class="bezel-inner">
+      <svg class="vc" viewBox="0 58 440 212" role="img" aria-label="Gráfico de ramas: versiones v1.0, v1.1 y v2.0 del firmware, con una rama de mejora y otra de corrección que se integran a la principal">
+          <defs><clipPath id="vc-clip"><rect class="vc-reveal" x="0" y="0" width="440" height="280"/></clipPath></defs>
+          <g class="vc-graph" clip-path="url(#vc-clip)">
+            <path class="vc-line main" d="M20 160 H420"/>
+            <path class="vc-line b1" d="M80 160 C 100 160 100 90 120 90 H 210 C 230 90 230 160 250 160"/>
+            <path class="vc-line b2" d="M270 160 C 288 160 288 228 306 228 H 324 C 342 228 342 160 360 160"/>
+            <text class="vc-branch" x="20" y="146">main</text>
+            <text class="vc-branch b1" x="124" y="76">mejora</text>
+            <text class="vc-branch b2" x="262" y="258">corrección</text>
+            <circle class="vc-dot main" cx="40" cy="160" r="6"/>
+            <circle class="vc-dot main" cx="80" cy="160" r="6"/>
+            <circle class="vc-dot b1" cx="145" cy="90" r="6"/>
+            <circle class="vc-dot b1" cx="190" cy="90" r="6"/>
+            <circle class="vc-dot main" cx="250" cy="160" r="6"/>
+            <circle class="vc-dot b2" cx="315" cy="228" r="6"/>
+            <circle class="vc-dot main" cx="360" cy="160" r="6"/>
+            <circle class="vc-ping" cx="400" cy="160" r="7"/>
+            <circle class="vc-dot headdot" cx="400" cy="160" r="7"/>
+            <g class="vc-tag"><rect x="51" y="176" width="58" height="22" rx="11"/><text x="80" y="191">v1.0</text></g>
+            <g class="vc-tag"><rect x="221" y="176" width="58" height="22" rx="11"/><text x="250" y="191">v1.1</text></g>
+            <g class="vc-tag head"><rect x="371" y="124" width="58" height="22" rx="11"/><text x="400" y="139">v2.0</text></g>
+          </g>
+        </svg>
+    </div></div>
+  </div>
+</section>
+
 <!-- APLICACIONES -->
 <section class="lines">
   <div class="wrap">
@@ -296,14 +325,14 @@
       <span class="eyebrow">Casos típicos</span>
       <h2 class="head">Qué nos piden resolver</h2>
     </div>
-    <div class="lines-grid">
+    <div class="lines-grid roomy">
       <div class="bezel l-card" data-reveal><div class="bezel-inner">
         <div class="l-top"><h3>Enlace a plataforma</h3><span class="badge">Integración</span></div>
         <p>Un equipo que mide bien pero no conversa con el software de gestión que ya usa la empresa.</p>
       </div></div>
       <div class="bezel l-card" data-reveal><div class="bezel-inner">
         <div class="l-top"><h3>Autonomía en terreno</h3><span class="badge">Batería</span></div>
-        <p>Nodos que deben operar meses sin alimentación, en lugares sin red eléctrica.</p>
+        <p>Nodos que deben operar días, meses o años a batería, en lugares sin red eléctrica.</p>
       </div></div>
       <div class="bezel l-card" data-reveal><div class="bezel-inner">
         <div class="l-top"><h3>Alarmas en tiempo real</h3><span class="badge">Alertas</span></div>
@@ -321,25 +350,21 @@
 <section class="faq">
   <div class="wrap">
     <div class="clients-head" data-reveal>
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2 class="head">Lo que nos preguntan antes de partir</h2>
+      <span class="eyebrow">FAQ</span>
+      <h2 class="head">Preguntas frecuentes</h2>
     </div>
     <div class="faq-list" data-reveal>
       <details class="faq-item" name="faq">
         <summary>¿Pueden programar sobre hardware que no diseñaron ustedes?</summary>
-        <p>Sí, siempre que tengamos acceso a la documentación o podamos levantarla. Es un pedido frecuente: la placa está bien, lo que falta es la lógica.</p>
+        <p>Sí, siempre que tengamos acceso a la documentación o podamos levantarla. Con frecuencia nos piden darle nueva lógica a equipos que ya funcionan.</p>
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Con qué protocolos trabajan?</summary>
-        <p>LoRa y LoRaWAN, LTE y LTE-M, Modbus RTU y TCP, MQTT, además de los buses habituales a nivel de placa. Si tu plataforma usa otro, lo evaluamos.</p>
+        <p>Nos adaptamos a cualquier protocolo. Ya tenemos experiencia con LoRa y LoRaWAN, LTE y LTE-M, Modbus RTU y TCP y MQTT, además de los buses habituales a nivel de placa.</p>
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Qué autonomía se puede lograr con batería?</summary>
-        <p>Depende de cuánto hay que medir y cada cuánto transmitir. Esa es justamente la conversación de diseño: definir la frecuencia mínima que te sirve y optimizar el consumo alrededor de eso.</p>
-      </details>
-      <details class="faq-item" name="faq">
-        <summary>¿Entregan el código fuente?</summary>
-        <p>Sí, el desarrollo contratado se entrega documentado y es del cliente.</p>
+        <p>Se pueden lograr días, meses o años, según cuánto haya que medir y cada cuánto transmitir. Definimos contigo la frecuencia mínima que te sirve y optimizamos el consumo en torno a eso.</p>
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Hacen mantención del firmware después?</summary>
@@ -356,12 +381,12 @@
       <span class="eyebrow">Seguir viendo</span>
       <h2 class="head">Otros servicios</h2>
     </div>
-    <div class="svc-grid" data-reveal>
-      <a class="svc-link bezel" href="diseno-de-hardware.html"><span class="bezel-inner"><strong>Diseño de hardware</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="produccion-electronica.html"><span class="bezel-inner"><strong>Producción</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="soporte-y-reparaciones.html"><span class="bezel-inner"><strong>Soporte y reparaciones</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="logistica-de-componentes.html"><span class="bezel-inner"><strong>Logística</strong><span class="icon">↗</span></span></a>
-    </div>
+    <ul class="svc-list" data-reveal>
+        <li><a href="diseno-de-hardware.html"><span class="n" aria-hidden="true">01</span><strong>Diseño de hardware</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="produccion-electronica.html"><span class="n" aria-hidden="true">02</span><strong>Producción</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="soporte-y-reparaciones.html"><span class="n" aria-hidden="true">03</span><strong>Soporte y reparaciones</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="logistica-de-componentes.html"><span class="n" aria-hidden="true">04</span><strong>Logística</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+      </ul>
   </div>
 </section>
 
@@ -391,7 +416,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <img class="wordmark-lg" src="assets/Logos_Tekroy/tekroy_pequeño.png" alt="Tekroy">
+    <img class="wordmark-lg" src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy">
     <nav class="f-servicios" aria-label="Servicios">
       <a href="diseno-de-hardware.html">Diseño de hardware</a>
       <a href="software-embebido.html" aria-current="page">Software embebido</a>
@@ -403,6 +428,7 @@
       <a href="index.html#inicio">Quiénes somos</a>
       <a href="index.html#industrias">Industrias</a>
       <a href="index.html#partners">Partners</a>
+      <a href="fondos-corfo-anid.html">Fondos e I+D</a>
       <a href="educacion.html">Educación</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>

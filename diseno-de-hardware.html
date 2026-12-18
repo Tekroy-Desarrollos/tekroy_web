@@ -101,7 +101,7 @@
             "itemOffered": {
               "@type": "Service",
               "name": "Esquemático y selección de componentes",
-              "description": "Definimos la arquitectura, el microcontrolador y cada componente pensando en disponibilidad y continuidad, no solo en el mejor número de la hoja de datos."
+              "description": "Definimos la arquitectura, el microcontrolador y cada componente pensando en su disponibilidad en el tiempo."
             }
           },
           {
@@ -124,8 +124,8 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Documentación y propiedad",
-              "description": "Te entregamos el diseño documentado. El desarrollo es tuyo; no quedas amarrado a nosotros para poder seguir."
+              "name": "Documentación del diseño",
+              "description": "Dejamos el diseño documentado, para que el equipo se pueda mantener y actualizar en el tiempo."
             }
           }
         ]
@@ -140,23 +140,15 @@
           "name": "¿Cuánto demora diseñar un equipo a medida?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Depende de la complejidad. Un desarrollo acotado sobre una base existente avanza bastante más rápido que un diseño desde cero con certificaciones de por medio. En la primera reunión definimos el alcance y recién ahí comprometemos plazos: preferimos una fecha realista a una que suene bien."
+            "text": "Depende de la complejidad. Un desarrollo sobre una base existente avanza más rápido que un diseño desde cero. Definimos el alcance en la primera reunión y recién ahí comprometemos plazos."
           }
         },
         {
           "@type": "Question",
-          "name": "¿El diseño queda de mi empresa?",
+          "name": "¿Trabajan con series reducidas?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Sí. Te entregamos el desarrollo documentado y la propiedad del diseño es tuya. No usamos el diseño como forma de amarrar al cliente."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "¿Trabajan con series pequeñas?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Sí. Fabricamos desde prototipos y series cortas hasta producciones medianas. De hecho la serie corta es donde más nos piden, porque las fábricas grandes no la toman."
+            "text": "Sí. Fabricamos desde prototipos y series reducidas hasta grandes cantidades, según lo que necesite tu proyecto."
           }
         },
         {
@@ -172,7 +164,7 @@
           "name": "¿Dónde están ubicados?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "En Viña del Mar, Región de Valparaíso, con stock propio en la Región Metropolitana y Valparaíso. Trabajamos proyectos en todo Chile."
+            "text": "En Viña del Mar. Trabajamos proyectos en todo Chile."
           }
         }
       ]
@@ -184,14 +176,14 @@
 <script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=37">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=53">
 </head>
 <body>
 
 <div class="topbar-wrap">
   <header class="topbar">
-    <a class="wordmark" href="index.html"><img src="assets/Logos_Tekroy/tekroy_pequeño.png" alt="Tekroy" height="22"></a>
+    <a class="wordmark" href="index.html"><img src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy" height="17"></a>
     <nav>
       <a href="index.html#servicios">Servicios</a>
       <a href="index.html#soluciones">Soluciones</a>
@@ -229,7 +221,7 @@
     <div data-reveal>
       <span class="eyebrow">Servicio</span>
       <h1 class="display">Diseño de hardware electrónico a medida</h1>
-      <p class="lead">Cuando el equipo que necesitas no existe en el catálogo de nadie, hay que diseñarlo. Eso es lo que hacemos: electrónica pensada para tu proceso, no adaptada a la fuerza desde un producto genérico.</p>
+      <p class="lead">Cuando el equipo que necesitas no existe en ningún catálogo, lo diseñamos para tu proceso, desde el requerimiento hasta el prototipo validado.</p>
       <div class="actions"><a class="button" href="#contacto-servicio">Conversemos tu proyecto<span class="icon">↗</span></a></div>
     </div>
   </div>
@@ -239,12 +231,11 @@
 <section class="intro">
   <div class="wrap">
     <div class="bezel intro-art" data-reveal><div class="bezel-inner">
-      <img src="assets/Productos/tarjeta_factor_REV1_3.webp" width="900" height="638" alt="Placa electrónica diseñada y fabricada por Tekroy Electrónica" fetchpriority="high">
+      <img src="assets/Productos/Modelo3D_Nodo_Despiece.webp" width="701" height="1179" alt="Modelo 3D despiezado de un equipo diseñado por Tekroy: tapa con antena, placa electrónica, batería, carcasa y sensor" fetchpriority="high">
     </div></div>
     <div class="svc-problema" data-reveal>
       <h2 class="head">El problema de comprar un equipo que casi sirve</h2>
-      <p class="lead">Compras un equipo importado porque es lo más parecido a lo que necesitas. Mide, pero no la variable que importa. Comunica, pero no con el sistema que ya tienes. Funciona en el escritorio y falla en terreno, donde hay polvo, vibración y temperatura.</p>
-      <p class="lead">Terminas pagando dos veces: el equipo y las horas de alguien tratando de hacerlo calzar. Y cuando se echa a perder, el repuesto llega del otro lado del mundo.</p>
+      <p class="lead">Compras un equipo importado porque es lo más parecido a lo que necesitas. Mide, pero no la variable que importa, y falla en terreno, donde hay polvo, vibración y temperatura.</p>
       <p class="lead">Un diseño a medida parte al revés: primero el requerimiento, después la electrónica.</p>
       <div class="tags intro-tags"><span>Esquemáticos</span><span>Diseño de PCB</span><span>Microcontroladores</span><span>Bajo consumo</span><span>Prototipado</span></div>
     </div>
@@ -257,7 +248,7 @@
     <div class="services-head" data-reveal>
       <span class="eyebrow">Qué incluye</span>
       <h2 class="head">Del requerimiento al prototipo funcionando</h2>
-      <p class="lead">Nos hacemos cargo del diseño completo, no de una parte suelta.</p>
+      <p class="lead">Nos hacemos cargo del diseño completo.</p>
     </div>
     <div class="bento">
       <div class="bezel item-1" data-reveal><div class="bezel-inner b-card">
@@ -267,8 +258,8 @@
       </div></div>
       <div class="bezel item-2" data-reveal><div class="bezel-inner b-card">
         <h3>Esquemático y selección de componentes</h3>
-        <p>Definimos la arquitectura, el microcontrolador y cada componente pensando en disponibilidad y continuidad, no solo en el mejor número de la hoja de datos.</p>
-        <div class="tags"><span>STM32</span><span>Disponibilidad</span></div>
+        <p>Definimos la arquitectura, el microcontrolador y cada componente pensando en su disponibilidad en el tiempo.</p>
+        <div class="tags"><span>STM32</span><span>ESP32</span><span>Disponibilidad</span></div>
       </div></div>
       <div class="bezel item-3" data-reveal><div class="bezel-inner b-card">
         <h3>Diseño de PCB</h3>
@@ -281,11 +272,49 @@
         <div class="tags"><span>MVP</span><span>Pruebas</span></div>
       </div></div>
       <div class="bezel item-5" data-reveal><div class="bezel-inner b-card">
-        <h3>Documentación y propiedad</h3>
-        <p>Te entregamos el diseño documentado. El desarrollo es tuyo; no quedas amarrado a nosotros para poder seguir.</p>
-        <div class="tags"><span>Documentación</span></div>
+        <h3>Documentación del diseño</h3>
+        <p>Dejamos el diseño documentado, para que el equipo se pueda mantener y actualizar en el tiempo.</p>
+        <div class="tags"><span>Documentación interna</span><span>Para el cliente</span><span>Markdown para IA</span></div>
       </div></div>
     </div>
+  </div>
+</section>
+
+<!-- VERSIONADO -->
+<section class="intro versionado">
+  <div class="wrap">
+    <div class="svc-problema" data-reveal>
+      <span class="eyebrow">Versionado</span>
+      <h2 class="head">Diseño versionado y documentado</h2>
+      <p class="lead">Guardamos cada revisión del diseño en repositorios privados, con el historial de lo que cambió entre una y otra.</p>
+      <p class="lead">Nos hacemos cargo de mantener la documentación al día con cada cambio.</p>
+      <div class="intro-tags"><span>Repositorios privados</span><span>Historial de cambios</span><span>Documentación al día</span></div>
+    </div>
+    <div class="bezel intro-art vc-art" data-reveal><div class="bezel-inner">
+      <svg class="vc" viewBox="0 58 440 212" role="img" aria-label="Gráfico de ramas: revisiones REV A, REV B y REV C del diseño, con una rama de mejora y otra de corrección que se integran a la principal">
+          <defs><clipPath id="vc-clip"><rect class="vc-reveal" x="0" y="0" width="440" height="280"/></clipPath></defs>
+          <g class="vc-graph" clip-path="url(#vc-clip)">
+            <path class="vc-line main" d="M20 160 H420"/>
+            <path class="vc-line b1" d="M80 160 C 100 160 100 90 120 90 H 210 C 230 90 230 160 250 160"/>
+            <path class="vc-line b2" d="M270 160 C 288 160 288 228 306 228 H 324 C 342 228 342 160 360 160"/>
+            <text class="vc-branch" x="20" y="146">main</text>
+            <text class="vc-branch b1" x="124" y="76">mejora</text>
+            <text class="vc-branch b2" x="262" y="258">corrección</text>
+            <circle class="vc-dot main" cx="40" cy="160" r="6"/>
+            <circle class="vc-dot main" cx="80" cy="160" r="6"/>
+            <circle class="vc-dot b1" cx="145" cy="90" r="6"/>
+            <circle class="vc-dot b1" cx="190" cy="90" r="6"/>
+            <circle class="vc-dot main" cx="250" cy="160" r="6"/>
+            <circle class="vc-dot b2" cx="315" cy="228" r="6"/>
+            <circle class="vc-dot main" cx="360" cy="160" r="6"/>
+            <circle class="vc-ping" cx="400" cy="160" r="7"/>
+            <circle class="vc-dot headdot" cx="400" cy="160" r="7"/>
+            <g class="vc-tag"><rect x="51" y="176" width="58" height="22" rx="11"/><text x="80" y="191">REV A</text></g>
+            <g class="vc-tag"><rect x="221" y="176" width="58" height="22" rx="11"/><text x="250" y="191">REV B</text></g>
+            <g class="vc-tag head"><rect x="371" y="124" width="58" height="22" rx="11"/><text x="400" y="139">REV C</text></g>
+          </g>
+        </svg>
+    </div></div>
   </div>
 </section>
 
@@ -296,7 +325,7 @@
       <span class="eyebrow">Dónde se aplica</span>
       <h2 class="head">Diseños que ya están operando</h2>
     </div>
-    <div class="lines-grid">
+    <div class="lines-grid roomy">
       <div class="bezel l-card" data-reveal><div class="bezel-inner">
         <div class="l-top"><h3>Telemetría agrícola</h3><span class="badge">Agro</span></div>
         <p>Sensores de humedad, temperatura y conductividad de suelo, presión de línea de riego y control de bombas.</p>
@@ -321,21 +350,17 @@
 <section class="faq">
   <div class="wrap">
     <div class="clients-head" data-reveal>
-      <span class="eyebrow">Preguntas frecuentes</span>
-      <h2 class="head">Lo que nos preguntan antes de partir</h2>
+      <span class="eyebrow">FAQ</span>
+      <h2 class="head">Preguntas frecuentes</h2>
     </div>
     <div class="faq-list" data-reveal>
       <details class="faq-item" name="faq">
         <summary>¿Cuánto demora diseñar un equipo a medida?</summary>
-        <p>Depende de la complejidad. Un desarrollo acotado sobre una base existente avanza bastante más rápido que un diseño desde cero con certificaciones de por medio. En la primera reunión definimos el alcance y recién ahí comprometemos plazos: preferimos una fecha realista a una que suene bien.</p>
+        <p>Depende de la complejidad. Un desarrollo sobre una base existente avanza más rápido que un diseño desde cero. Definimos el alcance en la primera reunión y recién ahí comprometemos plazos.</p>
       </details>
       <details class="faq-item" name="faq">
-        <summary>¿El diseño queda de mi empresa?</summary>
-        <p>Sí. Te entregamos el desarrollo documentado y la propiedad del diseño es tuya. No usamos el diseño como forma de amarrar al cliente.</p>
-      </details>
-      <details class="faq-item" name="faq">
-        <summary>¿Trabajan con series pequeñas?</summary>
-        <p>Sí. Fabricamos desde prototipos y series cortas hasta producciones medianas. De hecho la serie corta es donde más nos piden, porque las fábricas grandes no la toman.</p>
+        <summary>¿Trabajan con series reducidas?</summary>
+        <p>Sí. Fabricamos desde prototipos y series reducidas hasta grandes cantidades, según lo que necesite tu proyecto.</p>
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Puedo partir solo con un prototipo?</summary>
@@ -343,7 +368,7 @@
       </details>
       <details class="faq-item" name="faq">
         <summary>¿Dónde están ubicados?</summary>
-        <p>En Viña del Mar, Región de Valparaíso, con stock propio en la Región Metropolitana y Valparaíso. Trabajamos proyectos en todo Chile.</p>
+        <p>En Viña del Mar. Trabajamos proyectos en todo Chile.</p>
       </details>
     </div>
   </div>
@@ -356,12 +381,12 @@
       <span class="eyebrow">Seguir viendo</span>
       <h2 class="head">Otros servicios</h2>
     </div>
-    <div class="svc-grid" data-reveal>
-      <a class="svc-link bezel" href="software-embebido.html"><span class="bezel-inner"><strong>Software embebido</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="produccion-electronica.html"><span class="bezel-inner"><strong>Producción</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="soporte-y-reparaciones.html"><span class="bezel-inner"><strong>Soporte y reparaciones</strong><span class="icon">↗</span></span></a>
-      <a class="svc-link bezel" href="logistica-de-componentes.html"><span class="bezel-inner"><strong>Logística</strong><span class="icon">↗</span></span></a>
-    </div>
+    <ul class="svc-list" data-reveal>
+        <li><a href="software-embebido.html"><span class="n" aria-hidden="true">01</span><strong>Software embebido</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="produccion-electronica.html"><span class="n" aria-hidden="true">02</span><strong>Producción</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="soporte-y-reparaciones.html"><span class="n" aria-hidden="true">03</span><strong>Soporte y reparaciones</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+        <li><a href="logistica-de-componentes.html"><span class="n" aria-hidden="true">04</span><strong>Logística</strong><span class="icon" aria-hidden="true">↗</span></a></li>
+      </ul>
   </div>
 </section>
 
@@ -372,7 +397,7 @@
     <div class="trust-head" data-reveal>
       <span class="eyebrow">¿Tienes un requerimiento que no encuentras en catálogo?</span>
       <h2 class="head">Conversemos el proyecto</h2>
-      <p class="lead">Cuéntanos qué necesitas medir, controlar o automatizar. Te respondemos con un alcance concreto, no con un folleto.</p>
+      <p class="lead">Cuéntanos qué necesitas medir, controlar o automatizar. Te respondemos con un alcance concreto.</p>
     </div>
     <form class="c-form bezel edu-form" id="contact-form-servicio" data-asunto="Consulta por diseño de hardware a medida" data-reveal>
       <div class="bezel-inner">
@@ -391,7 +416,7 @@
 
 <footer class="footer">
   <div class="wrap">
-    <img class="wordmark-lg" src="assets/Logos_Tekroy/tekroy_pequeño.png" alt="Tekroy">
+    <img class="wordmark-lg" src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy">
     <nav class="f-servicios" aria-label="Servicios">
       <a href="diseno-de-hardware.html" aria-current="page">Diseño de hardware</a>
       <a href="software-embebido.html">Software embebido</a>
@@ -403,6 +428,7 @@
       <a href="index.html#inicio">Quiénes somos</a>
       <a href="index.html#industrias">Industrias</a>
       <a href="index.html#partners">Partners</a>
+      <a href="fondos-corfo-anid.html">Fondos e I+D</a>
       <a href="educacion.html">Educación</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>

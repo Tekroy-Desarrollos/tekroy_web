@@ -1,0 +1,35 @@
+# Tekroy Electrónica
+
+> Empresa chilena de ingeniería electrónica ubicada en Viña del Mar. Diseña, programa, fabrica y da soporte a hardware electrónico, telemetría e IoT a medida para industria, agricultura y energía, y desarrolla equipos para proyectos de I+D con fondos CORFO y ANID. Atiende clientes en todo Chile.
+
+Tekroy trabaja con un mismo equipo en todas las etapas: diseño de hardware, software embebido, producción, soporte y abastecimiento de componentes. El ensamblaje se realiza en Viña del Mar, sin tercerizar etapas con externos, e incluye prueba de cada unidad antes de la entrega. Mantiene stock propio de componentes en Viña del Mar.
+
+Datos de contacto:
+- Dirección: Pasaje Lautaro 37, Viña del Mar, Chile
+- Correo: contacto@tekroy.cl
+- Horario: lunes a viernes, 9:00–17:30
+- Instagram: https://www.instagram.com/tekroyelectronica/
+- LinkedIn: https://www.linkedin.com/company/tekroy-electrónica
+
+## Servicios
+
+- [Diseño de hardware](https://tekroy.cl/diseno-de-hardware.html): diseño de placas electrónicas y equipos a medida: levantamiento del requerimiento, esquemáticos, selección de componentes, diseño de PCB, prototipo, validación y documentación.
+- [Software embebido](https://tekroy.cl/software-embebido.html): firmware para microcontroladores: comunicaciones (experiencia en LoRa/LoRaWAN, LTE/LTE-M, Modbus RTU/TCP y MQTT, con capacidad de adaptarse a otros protocolos), operación a batería, lógica de control, alarmas y mantención de firmware propio y de terceros.
+- [Producción](https://tekroy.cl/produccion-electronica.html): ensamblaje de placas SMD (con máquinas pick and place) y THT, control de calidad y prueba de cada unidad, integración en gabinete y apoyo en la puesta en marcha. Desde prototipos hasta grandes cantidades.
+- [Soporte y reparaciones](https://tekroy.cl/soporte-y-reparaciones.html): diagnóstico, reparación a nivel de componente, soporte remoto, repuestos y mantenimiento preventivo, para equipos propios y de otros fabricantes, incluidos equipos descontinuados.
+- [Logística de componentes](https://tekroy.cl/logistica-de-componentes.html): stock propio en Viña del Mar, reemplazos homologados para componentes descontinuados, importación bajo demanda, compra por volumen y asesoría en la selección de componentes.
+
+## Proyectos con fondos e I+D
+
+- [Fondos CORFO, ANID e I+D](https://tekroy.cl/fondos-corfo-anid.html): desarrollo de hardware, firmware y prototipos para proyectos con financiamiento CORFO, ANID u otros fondos de investigación. Se definen con el cliente el nivel de madurez tecnológica (TRL) a alcanzar, los hitos y los plazos. Según la complejidad, un prototipo funcional puede estar listo desde unos 2 meses; los plazos se confirman antes de comprometerlos.
+
+## Productos propios
+
+- [Equipos TK IoT](https://tekroy.cl/#soluciones): sensor de calidad de suelo (humedad, temperatura y conductividad), sensor de presión de riego y sensor de nivel hidrostático con comunicación LTE.
+- [Catálogo](https://tekroy.cl/#catalogo): equipos agrícolas, de energía, industriales (controladores de vibración y de potencia), de laboratorio (viscosímetros) y de consumo.
+
+## Otras páginas
+
+- [Inicio](https://tekroy.cl/): presentación de la empresa, servicios, industrias, catálogo, alianzas y contacto.
+- [Educación](https://tekroy.cl/educacion.html): charlas, muestras y talleres de electrónica, soldadura y diseño de placas para colegios, institutos y universidades, en alianza con Global Chile Electrónica.
+- [Mapa del sitio](https://tekroy.cl/sitemap.xml)

@@ -189,7 +189,10 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 
 
 /* banda oscura de fondos e I+D */
-.trust-cta { margin-top: clamp(28px, 5vh, 44px); }
+.trust-cta { margin-top: clamp(28px, 5vh, 44px); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 28px; }
+.trust-cta .text-link { color: #fff; }
+.trust-cta .text-link span { color: #6fb6ff; }
+.trust-cta .text-link:hover { color: #6fb6ff; }
 .trust-cta .button.light { background: #fff; color: var(--accent-2); }
 .trust-cta .button.light .icon { background: var(--shell); }
 .trust-head { max-width: none; }
