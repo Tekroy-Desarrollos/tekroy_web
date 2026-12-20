@@ -118,6 +118,7 @@
       const datos = new FormData(form);
       datos.set('asunto', asunto);
       datos.set('pagina', location.pathname);
+      datos.set('tiempo', String(Math.round(performance.now() / 1000)));
 
       if (boton) { boton.disabled = true; boton.textContent = 'Enviando…'; }
 
