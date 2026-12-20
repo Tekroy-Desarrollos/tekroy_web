@@ -17,7 +17,7 @@
 //   service_click      clic en un servicio desde la home u "Otros servicios"
 // Cada evento lleva page_group (home, servicio, fondos, educacion, privacidad, 404).
 
-const GA_ID = '';
+const GA_ID = 'G-ZM778F1M7B';
 
 (() => {
   window.dataLayer = window.dataLayer || [];
