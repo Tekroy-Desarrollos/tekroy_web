@@ -3,25 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tekroy Electrónica — Hardware a medida e I+D (CORFO · ANID)</title>
+<title>Tekroy — Hardware y telemetría a medida, I+D CORFO y ANID</title>
 <meta name="description" content="Hardware electrónico, telemetría e IoT a medida desde Viña del Mar, Chile, para industria, agricultura y energía. Proyectos de I+D con fondos CORFO y ANID.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://tekroy.cl/">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Tekroy Electrónica">
-<meta property="og:title" content="Tekroy Electrónica — Hardware a medida e I+D (CORFO · ANID)">
+<meta property="og:title" content="Tekroy — Hardware y telemetría a medida, I+D CORFO y ANID">
 <meta property="og:description" content="Hardware electrónico, telemetría e IoT a medida desde Viña del Mar, Chile, para industria, agricultura y energía. Proyectos de I+D con fondos CORFO y ANID.">
 <meta property="og:url" content="https://tekroy.cl/">
-<meta property="og:image" content="https://tekroy.cl/assets/Productos/Foto_Terreno_Industrial.jpg">
+<meta property="og:image" content="https://tekroy.cl/assets/og-tekroy.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="2820">
-<meta property="og:image:height" content="1586">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Tekroy Electrónica — Hardware a medida e I+D (CORFO · ANID)">
+<meta name="twitter:title" content="Tekroy — Hardware y telemetría a medida, I+D CORFO y ANID">
 <meta name="twitter:description" content="Hardware electrónico, telemetría e IoT a medida desde Viña del Mar, Chile, para industria, agricultura y energía. Proyectos de I+D con fondos CORFO y ANID.">
-<meta name="twitter:image" content="https://tekroy.cl/assets/Productos/Foto_Terreno_Industrial.jpg">
+<meta name="twitter:image" content="https://tekroy.cl/assets/og-tekroy.jpg">
 
 <script type="application/ld+json">
 {
@@ -39,6 +39,7 @@
       "@type": ["Organization", "ProfessionalService"],
       "@id": "https://tekroy.cl/#organization",
       "name": "Tekroy Electrónica",
+      "legalName": "Tekroy Electrónica Ltda.",
       "url": "https://tekroy.cl/",
       "logo": {
         "@type": "ImageObject",
@@ -134,8 +135,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="preload" as="image" href="assets/Productos/Foto_Terreno_Industrial_1200.webp" fetchpriority="high">
-<link rel="stylesheet" href="styles.css?v=57">
-<link rel="stylesheet" href="home.css?v=4">
+<link rel="stylesheet" href="styles.css?v=59">
+<link rel="stylesheet" href="home.css?v=7">
 </head>
 <body class="home">
 
@@ -144,10 +145,9 @@
     <a class="wordmark" href="#inicio"><img src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy" width="118" height="17"></a>
     <nav>
       <a href="#servicios">Servicios</a>
-      <a href="#soluciones">Soluciones</a>
-      <a href="#industrias">Industrias</a>
+      <a href="#soluciones">Productos</a>
+      <a href="fondos-corfo-anid.html">Fondos e I+D</a>
       <a href="#clientes">Clientes</a>
-      <a href="educacion.html">Educación</a>
       <a href="#contacto">Contacto</a>
     </nav>
     <a class="button" href="#contacto">Escríbenos<span class="icon">↗</span></a>
@@ -158,10 +158,9 @@
   </header>
   <nav class="mobile-menu" id="mobile-menu">
     <a href="#servicios">Servicios</a>
-    <a href="#soluciones">Soluciones</a>
-    <a href="#industrias">Industrias</a>
+    <a href="#soluciones">Productos</a>
+    <a href="fondos-corfo-anid.html">Fondos e I+D</a>
     <a href="#clientes">Clientes</a>
-    <a href="educacion.html">Educación</a>
     <a href="#contacto">Contacto</a>
   </nav>
 </div>
@@ -172,9 +171,9 @@
 <section class="hero-home" id="inicio">
   <div class="wrap">
     <div data-reveal>
-      <span class="eyebrow">Ingeniería electrónica a medida</span>
-      <h1 class="display"><span class="ln">Conectamos el mundo</span> <span class="ln soft">que te rodea</span></h1>
-      <p class="lead">Diseño, desarrollo y producción de placas electrónicas y sistemas con microcontroladores, del boceto al equipo operando en terreno.</p>
+      <span class="eyebrow">Conectamos el mundo que te rodea</span>
+      <h1 class="display"><span class="ln">Hardware y telemetría</span> <span class="ln soft">a medida</span></h1>
+      <p class="lead">Diseño, desarrollo y producción de placas electrónicas y equipos IoT, del boceto al equipo operando en terreno.</p>
       <div class="actions">
         <a class="button" href="#contacto">Escríbenos<span class="icon">↗</span></a>
         <a class="text-link" href="#servicios">Conoce nuestros servicios<span aria-hidden="true">→</span></a>
@@ -247,35 +246,97 @@
   </div>
 </section>
 
-<!-- 4. ENFOQUE -->
-<section class="sec bg-shell" aria-labelledby="enfoque-title">
+<!-- 4. CLIENTES -->
+<section class="clients bg-shell" id="clientes">
   <div class="wrap">
-    <div class="band-head" data-reveal>
-      <span class="eyebrow">Cómo trabajamos</span>
-      <h2 class="head" id="enfoque-title">Del requerimiento a la operación continua</h2>
+    <div class="clients-head" data-reveal>
+      <span class="eyebrow">Clientes</span>
+      <h2 class="head">Confían en nosotros</h2>
     </div>
-    <div class="approach-grid">
-      <div class="approach-col" data-reveal>
-        <div class="approach-n">01</div>
-        <h3>Entendemos el problema antes de diseñar</h3>
-        <p>Partimos por la variable que necesitas medir o controlar y el entorno donde va a operar el equipo.</p>
-      </div>
-      <div class="approach-col" data-reveal>
-        <div class="approach-n">02</div>
-        <h3>Hardware, firmware y producción</h3>
-        <p>Diseño electrónico, software embebido y manufactura en un mismo equipo, sin subcontratar cada etapa por separado.</p>
-      </div>
-      <div class="approach-col" data-reveal>
-        <div class="approach-n">03</div>
-        <h3>Continuidad después de la instalación</h3>
-        <p>Soporte, diagnóstico y reparación para que el equipo siga funcionando en terreno.</p>
-      </div>
+  </div>
+  <div class="carousel clients-carousel">
+    <div class="carousel-track clients-track">
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/copec.webp" alt="Copec">
+        <p>Desarrollo de telemetría para estaciones de servicio e industria.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/drager.webp" alt="Dräger | SIMSA">
+        <p>De prototipo a producción para sistemas de seguridad.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/tecnored.webp" alt="Tecnored">
+        <p>Diseño y fabricación de repuestos para sistemas de control.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/phynovo.webp" alt="Phynovo">
+        <p>Fabricación de viscosímetros para micromuestras.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/factor.webp" alt="Factor — Tecnología en Vibración">
+        <p>Controladores electrónicos para equipos de vibración industrial.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/usm.webp" alt="Universidad Técnica Federico Santa María">
+        <p>Prácticas profesionales y mantención de equipamiento de laboratorio.</p>
+      </div></div>
+      <div class="bezel c-card"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/pucv.webp" alt="Pontificia Universidad Católica de Valparaíso">
+        <p>Vinculación con empresas y fabricación de PCBs.</p>
+      </div></div>
+
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/copec.webp" alt="">
+        <p>Desarrollo de telemetría para estaciones de servicio e industria.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/drager.webp" alt="">
+        <p>De prototipo a producción para sistemas de seguridad.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/tecnored.webp" alt="">
+        <p>Diseño y fabricación de repuestos para sistemas de control.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/phynovo.webp" alt="">
+        <p>Fabricación de viscosímetros para micromuestras.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/factor.webp" alt="">
+        <p>Controladores electrónicos para equipos de vibración industrial.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/usm.webp" alt="">
+        <p>Prácticas profesionales y mantención de equipamiento de laboratorio.</p>
+      </div></div>
+      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
+        <img class="c-logo-img" src="assets/Logos_Clientes/trim/pucv.webp" alt="">
+        <p>Vinculación con empresas y fabricación de PCBs.</p>
+      </div></div>
     </div>
   </div>
 </section>
 
-<!-- 5. TECNOLOGÍA PROPIA: fichas técnicas -->
-<section class="sec bg-white" id="soluciones">
+<!-- 5. MÉTODO -->
+<section class="sec bg-white" aria-labelledby="metodo-title">
+  <div class="wrap">
+    <div class="band-head" data-reveal>
+      <span class="eyebrow">Método</span>
+      <h2 class="head" id="metodo-title">Un proyecto a medida, paso a paso</h2>
+      <p class="lead">Sabes qué viene en cada etapa antes de empezar.</p>
+    </div>
+    <ol class="steps">
+      <li data-reveal><h3>Requerimiento</h3><p>Definimos qué medir o controlar y dónde va a operar.</p></li>
+      <li data-reveal><h3>Diseño</h3><p>Esquemáticos, PCB y selección de componentes.</p></li>
+      <li data-reveal><h3>Prototipo y firmware</h3><p>Programación, pruebas y ajustes en banco.</p></li>
+      <li data-reveal><h3>Producción</h3><p>Ensamblaje y control de calidad.</p></li>
+      <li data-reveal><h3>Soporte</h3><p>Seguimiento postventa con el equipo ya en terreno.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 6. TECNOLOGÍA PROPIA: fichas técnicas -->
+<section class="sec bg-shell" id="soluciones">
   <div class="wrap">
     <div class="band-head" data-reveal>
       <span class="eyebrow">Tecnología propia</span>
@@ -326,8 +387,8 @@
   </div>
 </section>
 
-<!-- 6. INDUSTRIAS -->
-<section class="sec bg-shell" id="industrias">
+<!-- 7. INDUSTRIAS -->
+<section class="sec bg-white" id="industrias">
   <div class="wrap">
     <div class="band-head" data-reveal>
       <span class="eyebrow">Industrias</span>
@@ -351,24 +412,6 @@
         <div class="ind-body"><h3>Laboratorio</h3><p>Instrumentos de medición fabricados a medida.</p><a class="text-link" href="#catalogo" data-filter-link="laboratorio">Ver productos<span aria-hidden="true">↗</span></a></div>
       </div></article>
     </div>
-  </div>
-</section>
-
-<!-- 7. MÉTODO -->
-<section class="sec bg-white" aria-labelledby="metodo-title">
-  <div class="wrap">
-    <div class="band-head" data-reveal>
-      <span class="eyebrow">Método</span>
-      <h2 class="head" id="metodo-title">Un proyecto a medida, paso a paso</h2>
-      <p class="lead">Sabes qué viene en cada etapa antes de empezar.</p>
-    </div>
-    <ol class="steps">
-      <li data-reveal><h3>Requerimiento</h3><p>Definimos qué medir o controlar y dónde va a operar.</p></li>
-      <li data-reveal><h3>Diseño</h3><p>Esquemáticos, PCB y selección de componentes.</p></li>
-      <li data-reveal><h3>Prototipo y firmware</h3><p>Programación, pruebas y ajustes en banco.</p></li>
-      <li data-reveal><h3>Producción</h3><p>Ensamblaje y control de calidad.</p></li>
-      <li data-reveal><h3>Soporte</h3><p>Seguimiento postventa con el equipo ya en terreno.</p></li>
-    </ol>
   </div>
 </section>
 
@@ -579,103 +622,7 @@
   </div>
 </section>
 
-<!-- 9. CLIENTES -->
-<section class="clients bg-white" id="clientes">
-  <div class="wrap">
-    <div class="clients-head" data-reveal>
-      <span class="eyebrow">Clientes</span>
-      <h2 class="head">Confían en nosotros</h2>
-    </div>
-  </div>
-  <div class="carousel clients-carousel">
-    <div class="carousel-track clients-track">
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/copec.webp" alt="Copec">
-        <p>Desarrollo de telemetría para estaciones de servicio e industria.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/drager.webp" alt="Dräger | SIMSA">
-        <p>De prototipo a producción para sistemas de seguridad.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/tecnored.webp" alt="Tecnored">
-        <p>Diseño y fabricación de repuestos para sistemas de control.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/phynovo.webp" alt="Phynovo">
-        <p>Fabricación de viscosímetros para micromuestras.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/factor.webp" alt="Factor — Tecnología en Vibración">
-        <p>Controladores electrónicos para equipos de vibración industrial.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/usm.webp" alt="Universidad Técnica Federico Santa María">
-        <p>Prácticas profesionales y mantención de equipamiento de laboratorio.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/PUCV_Escudo.svg" alt="Pontificia Universidad Católica de Valparaíso">
-        <p>Vinculación con empresas y fabricación de PCBs.</p>
-      </div></div>
-      <div class="bezel c-card"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/mtk.webp" alt="MTK Tecnologías Aplicadas">
-        <p>Fabricación de telemetría industrial.</p>
-      </div></div>
-
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/copec.webp" alt="">
-        <p>Desarrollo de telemetría para estaciones de servicio e industria.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/drager.webp" alt="">
-        <p>De prototipo a producción para sistemas de seguridad.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/tecnored.webp" alt="">
-        <p>Diseño y fabricación de repuestos para sistemas de control.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/phynovo.webp" alt="">
-        <p>Fabricación de viscosímetros para micromuestras.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/factor.webp" alt="">
-        <p>Controladores electrónicos para equipos de vibración industrial.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/usm.webp" alt="">
-        <p>Prácticas profesionales y mantención de equipamiento de laboratorio.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/PUCV_Escudo.svg" alt="">
-        <p>Vinculación con empresas y fabricación de PCBs.</p>
-      </div></div>
-      <div class="bezel c-card" aria-hidden="true"><div class="bezel-inner">
-        <img class="c-logo-img" src="assets/Logos_Clientes/trim/mtk.webp" alt="">
-        <p>Fabricación de telemetría industrial.</p>
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 10. ALIANZAS -->
-<section class="partner bg-shell" id="partners">
-  <div class="wrap">
-    <div class="partner-grid" data-reveal>
-      <div class="partner-copy">
-        <span class="eyebrow">Alianzas</span>
-        <h2 class="head">Global Chile Electrónica</h2>
-        <p class="lead">Somos partners de Global Chile Electrónica en el aprovisionamiento de componentes y la distribución de una línea exclusiva de productos fabricados para ellos.</p>
-        <img class="partner-logo" src="assets/Logos_Partners/global_logo_naranja.png" alt="Global Chile Electrónica">
-      </div>
-      <div class="bezel partner-art"><div class="bezel-inner">
-        <img src="assets/Productos/Educacion_Panel_Domotica.webp" width="900" height="600" alt="Panel de domótica educativo fabricado por Tekroy para Global Chile Electrónica" loading="lazy">
-      </div></div>
-    </div>
-  </div>
-</section>
-
-<!-- 11. FONDOS E I+D (banda oscura) -->
+<!-- 9. FONDOS E I+D (banda oscura) -->
 <section class="trust" id="fondos">
   <div class="wrap">
     <div class="trust-head" data-reveal>
@@ -701,7 +648,24 @@
   </div>
 </section>
 
-<!-- 13. PRESENCIA -->
+<!-- 10. ALIANZAS -->
+<section class="partner bg-white" id="partners">
+  <div class="wrap">
+    <div class="partner-grid" data-reveal>
+      <div class="partner-copy">
+        <span class="eyebrow">Alianzas</span>
+        <h2 class="head">Global Chile Electrónica</h2>
+        <p class="lead">Somos partners de Global Chile Electrónica en el aprovisionamiento de componentes y la distribución de una línea exclusiva de productos fabricados para ellos.</p>
+        <img class="partner-logo" src="assets/Logos_Partners/global_logo_naranja.png" alt="Global Chile Electrónica">
+      </div>
+      <div class="bezel partner-art"><div class="bezel-inner">
+        <img src="assets/Productos/Educacion_Panel_Domotica.webp" width="900" height="600" alt="Panel de domótica educativo fabricado por Tekroy para Global Chile Electrónica" loading="lazy">
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11. PRESENCIA -->
 <section class="sec bg-shell" aria-labelledby="pres-title">
   <div class="wrap pres-grid">
     <div data-reveal>
@@ -731,7 +695,7 @@
   </div>
 </section>
 
-<!-- 14. CIERRE: panel de plano con CTA + formulario -->
+<!-- 12. CIERRE: panel de plano con CTA + formulario -->
 <section class="closing-sec" id="contacto">
   <div class="wrap">
     <div class="closing-panel" data-reveal>
@@ -745,13 +709,38 @@
         </ol>
         <a class="button light" href="mailto:contacto@tekroy.cl">Escríbenos<span class="icon">↗</span></a>
       </div>
-      <form class="c-form bezel" id="contact-form">
+      <form class="c-form bezel js-lead-form" id="contact-form" action="enviar.php" method="post" data-asunto="Consulta desde tekroy.cl">
         <div class="bezel-inner">
-          <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" placeholder="Tu nombre" required></div>
-          <div class="field"><label for="f-empresa">Empresa</label><input id="f-empresa" type="text" name="empresa" placeholder="Tu empresa (opcional)"></div>
+          <div class="field-row">
+            <div class="field"><label for="f-nombre">Nombre</label><input id="f-nombre" type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required></div>
+            <div class="field"><label for="f-correo">Correo</label><input id="f-correo" type="email" name="correo" placeholder="tu@empresa.cl" autocomplete="email" required></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="f-empresa">Organización</label><input id="f-empresa" type="text" name="empresa" placeholder="Tu organización" autocomplete="organization"></div>
+            <div class="field"><label for="f-telefono">Teléfono (opcional)</label><input id="f-telefono" type="tel" name="telefono" placeholder="+56 9" autocomplete="tel"></div>
+          </div>
+          <div class="field-row">
+            <div class="field"><label for="f-tipo">Tipo de organización</label>
+              <select id="f-tipo" name="tipo" required>
+                <option value="" disabled selected>Selecciona</option>
+                <option>Empresa</option>
+                <option>Municipalidad u organismo público</option>
+                <option>Universidad o centro de investigación</option>
+                <option>Otro</option>
+              </select></div>
+            <div class="field"><label for="f-etapa">Etapa (opcional)</label>
+              <select id="f-etapa" name="etapa">
+                <option value="" selected>Selecciona</option>
+                <option>Tengo una idea</option>
+                <option>Tengo un prototipo</option>
+                <option>Necesito fabricar equipos</option>
+                <option>Tengo equipos operando</option>
+              </select></div>
+          </div>
           <div class="field"><label for="f-mensaje">Mensaje</label><textarea id="f-mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto" required></textarea></div>
+          <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
           <button type="submit" class="button">Enviar<span class="icon">↗</span></button>
-          <p class="small muted small-print">Al enviar, se abrirá tu cliente de correo con el mensaje listo para despachar.</p>
+          <p class="small muted small-print form-status" role="status" aria-live="polite">Te respondemos a tu correo. También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
         </div>
       </form>
     </div>
@@ -771,7 +760,6 @@
       <a href="logistica-de-componentes.html">Logística</a>
     </nav>
     <nav>
-      <a href="#inicio">Quiénes somos</a>
       <a href="#servicios">Servicios</a>
       <a href="#industrias">Industrias</a>
       <a href="#partners">Partners</a>
@@ -779,12 +767,13 @@
       <a href="educacion.html">Educación</a>
       <a href="#contacto">Contacto</a>
     </nav>
+    <p class="f-contact"><a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a><span aria-hidden="true">·</span>Lunes a viernes, 9:00–17:30</p>
     <p class="f-meta">Tekroy Electrónica Ltda. · Pasaje Lautaro 37, Viña del Mar, Chile · © 2026 Tekroy</p>
     <p class="f-credits">Fotografías: productos, placas y trabajo en terreno propios de Tekroy.</p>
   </div>
 </footer>
 
-<script src="script.js?v=18"></script>
+<script src="script.js?v=19"></script>
 <script src="home.js?v=1"></script>
 </body>
 </html>

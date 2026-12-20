@@ -13,15 +13,15 @@
 <meta property="og:title" content="Experiencia en proyectos CORFO, ANID e I+D | Tekroy">
 <meta property="og:description" content="Hardware, firmware y prototipos para proyectos CORFO, ANID y de I+D: definimos contigo el nivel de madurez tecnológica (TRL), los hitos y los plazos.">
 <meta property="og:url" content="https://tekroy.cl/fondos-corfo-anid.html">
-<meta property="og:image" content="https://tekroy.cl/assets/Productos/Foto_Terreno_Industrial.jpg">
+<meta property="og:image" content="https://tekroy.cl/assets/og-tekroy.jpg">
 <meta property="og:image:type" content="image/jpeg">
-<meta property="og:image:width" content="2820">
-<meta property="og:image:height" content="1586">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Experiencia en proyectos CORFO, ANID e I+D | Tekroy">
 <meta name="twitter:description" content="Hardware, firmware y prototipos para proyectos CORFO, ANID y de I+D: definimos contigo el nivel de madurez tecnológica (TRL), los hitos y los plazos.">
-<meta name="twitter:image" content="https://tekroy.cl/assets/Productos/Foto_Terreno_Industrial.jpg">
+<meta name="twitter:image" content="https://tekroy.cl/assets/og-tekroy.jpg">
 
 <link rel="icon" type="image/png" href="assets/Logos_Tekroy/favicon_azul.png">
 <link rel="apple-touch-icon" href="assets/Logos_Tekroy/favicon_azul.png">
@@ -43,7 +43,7 @@
       "about": {
         "@id": "https://tekroy.cl/#organization"
       },
-      "primaryImageOfPage": "https://tekroy.cl/assets/Productos/Foto_Terreno_Industrial.jpg",
+      "primaryImageOfPage": "https://tekroy.cl/assets/og-tekroy.jpg",
       "breadcrumb": {
         "@id": "https://tekroy.cl/fondos-corfo-anid.html#breadcrumb"
       }
@@ -212,7 +212,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=57">
+<link rel="stylesheet" href="styles.css?v=59">
 </head>
 <body>
 
@@ -221,10 +221,9 @@
     <a class="wordmark" href="index.html"><img src="assets/Logos_Tekroy/tekroy_sin_fondo.png" alt="Tekroy" width="118" height="17"></a>
     <nav>
       <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#soluciones">Soluciones</a>
-      <a href="index.html#industrias">Industrias</a>
+      <a href="index.html#soluciones">Productos</a>
+      <a href="fondos-corfo-anid.html" aria-current="page">Fondos e I+D</a>
       <a href="index.html#clientes">Clientes</a>
-      <a href="educacion.html">Educación</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>
     <a class="button" href="#contacto-servicio">Escríbenos<span class="icon">↗</span></a>
@@ -235,10 +234,9 @@
   </header>
   <nav class="mobile-menu" id="mobile-menu">
     <a href="index.html#servicios">Servicios</a>
-    <a href="index.html#soluciones">Soluciones</a>
-    <a href="index.html#industrias">Industrias</a>
+    <a href="index.html#soluciones">Productos</a>
+    <a href="fondos-corfo-anid.html" aria-current="page">Fondos e I+D</a>
     <a href="index.html#clientes">Clientes</a>
-    <a href="educacion.html">Educación</a>
     <a href="#contacto-servicio">Contacto</a>
   </nav>
 </div>
@@ -449,13 +447,38 @@
       <h2 class="head">Escríbenos</h2>
       <p class="lead">Cuéntanos qué quieres desarrollar, a qué nivel de madurez quieres llegar y qué plazos tienes.</p>
     </div>
-    <form class="c-form bezel edu-form" id="contact-form-servicio" data-asunto="Consulta por proyecto con fondos CORFO / ANID / I+D" data-reveal>
+    <form class="c-form bezel edu-form js-lead-form" id="contact-form-servicio" action="enviar.php" method="post" data-asunto="Consulta por proyecto con fondos CORFO / ANID / I+D" data-reveal>
       <div class="bezel-inner">
-        <div class="field"><label for="fs-nombre">Nombre</label><input id="fs-nombre" type="text" name="nombre" placeholder="Tu nombre" required></div>
-        <div class="field"><label for="fs-empresa">Empresa o institución</label><input id="fs-empresa" type="text" name="empresa" placeholder="Tu empresa o institución (opcional)"></div>
+        <div class="field-row">
+          <div class="field"><label for="fs-nombre">Nombre</label><input id="fs-nombre" type="text" name="nombre" placeholder="Tu nombre" autocomplete="name" required></div>
+          <div class="field"><label for="fs-correo">Correo</label><input id="fs-correo" type="email" name="correo" placeholder="tu@empresa.cl" autocomplete="email" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fs-empresa">Organización</label><input id="fs-empresa" type="text" name="empresa" placeholder="Tu organización" autocomplete="organization"></div>
+          <div class="field"><label for="fs-telefono">Teléfono (opcional)</label><input id="fs-telefono" type="tel" name="telefono" placeholder="+56 9" autocomplete="tel"></div>
+        </div>
+        <div class="field-row">
+          <div class="field"><label for="fs-tipo">Tipo de organización</label>
+            <select id="fs-tipo" name="tipo" required>
+              <option value="" disabled selected>Selecciona</option>
+              <option>Empresa</option>
+              <option>Municipalidad u organismo público</option>
+              <option>Universidad o centro de investigación</option>
+              <option>Otro</option>
+            </select></div>
+          <div class="field"><label for="fs-etapa">Etapa (opcional)</label>
+            <select id="fs-etapa" name="etapa">
+              <option value="" selected>Selecciona</option>
+              <option>Tengo una idea</option>
+              <option>Tengo un prototipo</option>
+              <option>Necesito fabricar equipos</option>
+              <option>Tengo equipos operando</option>
+            </select></div>
+        </div>
         <div class="field"><label for="fs-mensaje">Mensaje</label><textarea id="fs-mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto" required></textarea></div>
+        <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
         <button type="submit" class="button">Enviar<span class="icon">↗</span></button>
-        <p class="small muted small-print">Al enviar, se abrirá tu cliente de correo con el mensaje listo para despachar.</p>
+        <p class="small muted small-print form-status" role="status" aria-live="polite">Te respondemos a tu correo. También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
       </div>
     </form>
     </div>
@@ -475,17 +498,17 @@
       <a href="logistica-de-componentes.html">Logística</a>
     </nav>
     <nav>
-      <a href="index.html#inicio">Quiénes somos</a>
       <a href="index.html#industrias">Industrias</a>
       <a href="index.html#partners">Partners</a>
       <a href="fondos-corfo-anid.html" aria-current="page">Fondos e I+D</a>
       <a href="educacion.html">Educación</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>
+    <p class="f-contact"><a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a><span aria-hidden="true">·</span>Lunes a viernes, 9:00–17:30</p>
     <p class="f-meta">Tekroy Electrónica Ltda. · Pasaje Lautaro 37, Viña del Mar, Chile · © 2026 Tekroy</p>
   </div>
 </footer>
 
-<script src="script.js?v=18"></script>
+<script src="script.js?v=19"></script>
 </body>
 </html>

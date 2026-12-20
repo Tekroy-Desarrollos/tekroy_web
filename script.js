@@ -82,51 +82,74 @@
   });
 })();
 
-// Contact form — no backend: opens a mailto: with the message filled in.
+// Formularios de contacto: se envían a enviar.php y muestran la confirmación en la misma página.
+// Si el envío falla (sin conexión, servidor sin PHP, etc.), se abre el correo del visitante
+// con el mensaje listo, para no perder el contacto.
 (() => {
-  const form = document.getElementById('contact-form');
-  if (!form) return;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const nombre = form.nombre.value.trim();
-    const empresa = form.empresa.value.trim();
-    const mensaje = form.mensaje.value.trim();
-    const quien = empresa ? `soy ${nombre} de la empresa ${empresa}` : `soy ${nombre}`;
-    const subject = encodeURIComponent('Consulta desde tekroy.cl');
-    const body = encodeURIComponent(`Estimado equipo de Tekroy Electrónica, ${quien},\n\n${mensaje}`);
-    window.location.href = `mailto:contacto@tekroy.cl?subject=${subject}&body=${body}`;
-  });
-})();
+  const forms = document.querySelectorAll('.js-lead-form');
+  if (!forms.length) return;
+  const DESTINO = 'contacto@tekroy.cl';
 
-// Contact form (educación) — same pattern, with "institución" instead of "empresa".
-(() => {
-  const form = document.getElementById('contact-form-edu');
-  if (!form) return;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const nombre = form.nombre.value.trim();
-    const institucion = form.institucion.value.trim();
-    const mensaje = form.mensaje.value.trim();
-    const quien = institucion ? `soy ${nombre} de la institución ${institucion}` : `soy ${nombre}`;
-    const subject = encodeURIComponent('Programa educativo Tekroy');
-    const body = encodeURIComponent(`Estimado equipo de Tekroy Electrónica, ${quien},\n\n${mensaje}`);
-    window.location.href = `mailto:contacto@tekroy.cl?subject=${subject}&body=${body}`;
-  });
-})();
+  const mailtoDe = (form, asunto) => {
+    const d = new FormData(form);
+    const lineas = [
+      `Nombre: ${d.get('nombre') || ''}`,
+      `Correo: ${d.get('correo') || ''}`,
+      d.get('empresa') ? `Organización: ${d.get('empresa')}` : '',
+      d.get('telefono') ? `Teléfono: ${d.get('telefono')}` : '',
+      d.get('tipo') ? `Tipo de organización: ${d.get('tipo')}` : '',
+      d.get('etapa') ? `Etapa del proyecto: ${d.get('etapa')}` : '',
+      '',
+      d.get('mensaje') || '',
+    ].filter((l, i) => l !== '' || i === 6);
+    return `mailto:${DESTINO}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(lineas.join('\n'))}`;
+  };
 
-// Contact form (páginas de servicio) — el asunto del correo viene del data-asunto de la página.
-(() => {
-  const form = document.getElementById('contact-form-servicio');
-  if (!form) return;
-  form.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const nombre = form.nombre.value.trim();
-    const empresa = form.empresa.value.trim();
-    const mensaje = form.mensaje.value.trim();
-    const quien = empresa ? `soy ${nombre} de la empresa ${empresa}` : `soy ${nombre}`;
-    const asunto = form.dataset.asunto || 'Consulta desde tekroy.cl';
-    const subject = encodeURIComponent(asunto);
-    const body = encodeURIComponent(`Estimado equipo de Tekroy Electrónica, ${quien},\n\n${mensaje}`);
-    window.location.href = `mailto:contacto@tekroy.cl?subject=${subject}&body=${body}`;
+  forms.forEach((form) => {
+    const status = form.querySelector('.form-status');
+    const boton = form.querySelector('button[type="submit"]');
+    const textoBoton = boton ? boton.innerHTML : '';
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (!form.checkValidity()) { form.reportValidity(); return; }
+
+      const asunto = form.dataset.asunto || 'Consulta desde tekroy.cl';
+      const datos = new FormData(form);
+      datos.set('asunto', asunto);
+      datos.set('pagina', location.pathname);
+
+      if (boton) { boton.disabled = true; boton.textContent = 'Enviando…'; }
+
+      try {
+        const r = await fetch(form.getAttribute('action') || 'enviar.php', {
+          method: 'POST', body: datos, headers: { Accept: 'application/json' },
+        });
+        const j = await r.json();
+        if (!r.ok || !j.ok) throw new Error(j.error || 'Error de envío');
+
+        const nombre = (datos.get('nombre') || '').toString().split(' ')[0];
+        const inner = form.querySelector('.bezel-inner');
+        inner.innerHTML = '';
+        const h = document.createElement('p'); h.className = 'form-ok-title'; h.textContent = `¡Gracias${nombre ? ', ' + nombre : ''}!`;
+        const p = document.createElement('p'); p.className = 'form-ok-text';
+        p.textContent = `Recibimos tu mensaje. Te responderemos a ${datos.get('correo')} dentro de nuestro horario hábil (lunes a viernes, 9:00–17:30).`;
+        inner.append(h, p);
+        inner.setAttribute('role', 'status');
+
+        window.dataLayer = window.dataLayer || [];
+        window.dataLayer.push({ event: 'generate_lead', form_id: form.id, tipo: datos.get('tipo') || '', etapa: datos.get('etapa') || '' });
+      } catch (err) {
+        if (boton) { boton.disabled = false; boton.innerHTML = textoBoton; }
+        if (status) {
+          status.innerHTML = '';
+          status.append('No pudimos enviar el formulario. Te abrimos tu correo con el mensaje listo; si no se abre, escríbenos a ');
+          const a = document.createElement('a'); a.href = `mailto:${DESTINO}`; a.textContent = DESTINO;
+          status.append(a, '.');
+          status.classList.add('is-error');
+        }
+        window.location.href = mailtoDe(form, asunto);
+      }
+    });
   });
 })();

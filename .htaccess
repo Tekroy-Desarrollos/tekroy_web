@@ -1,0 +1,21 @@
+# Página de error propia
+ErrorDocument 404 /404.html
+
+RewriteEngine On
+
+# www.tekroy.cl → tekroy.cl (evita contenido duplicado)
+RewriteCond %{HTTP_HOST} ^www\.tekroy\.cl$ [NC]
+RewriteRule ^(.*)$ https://tekroy.cl/$1 [R=301,L]
+
+# Caché del navegador: CSS y JS llevan ?v= en cada cambio, así que pueden guardarse más tiempo
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/javascript "access plus 1 month"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/png "access plus 6 months"
+  ExpiresByType image/jpeg "access plus 6 months"
+  ExpiresByType image/svg+xml "access plus 6 months"
+</IfModule>
