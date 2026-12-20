@@ -635,3 +635,23 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 @keyframes vc-draw { 0% { transform: scaleX(0); } 55%, 100% { transform: scaleX(1); } }
 @keyframes vc-fade { 0%, 90% { opacity: 1; } 97%, 100% { opacity: 0; } }
 @keyframes vc-ping { 0% { opacity: .45; transform: scale(1); } 100% { opacity: 0; transform: scale(2.6); } }
+
+/* ---------- política de privacidad ---------- */
+.legal { padding: 0 0 clamp(64px, 9vh, 108px); }
+.legal-body { max-width: 68ch; }
+.legal-body h2 { font-size: var(--step-card); font-weight: 600; margin: 32px 0 10px; color: var(--ink); }
+.legal-body h2:first-child { margin-top: 0; }
+.legal-body p { color: var(--muted); line-height: 1.65; }
+.legal-body a { color: var(--accent); font-weight: 500; }
+
+/* ---------- aviso de cookies (solo aparece cuando GA está activo) ---------- */
+.consent { position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 60; max-width: 34rem; margin-left: auto;
+  display: flex; flex-direction: column; gap: 14px; padding: 18px 20px; border-radius: 20px;
+  background: rgba(255,255,255,0.96); backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+  box-shadow: var(--shadow-float), inset 0 0 0 1px rgba(20,24,27,0.08); font-size: var(--step-small); color: var(--ink); }
+.consent a { color: var(--accent); font-weight: 500; }
+.consent-actions { display: flex; gap: 10px; justify-content: flex-end; }
+.consent-btn { padding: 9px 18px; border-radius: var(--radius-pill); font-size: var(--step-small); font-weight: 500; background: var(--shell); color: var(--ink); transition: background var(--t-hover) ease; }
+.consent-btn:hover { background: #cfdbe5; }
+.consent-btn.is-primary { background: var(--accent); color: #fff; }
+.consent-btn.is-primary:hover { background: var(--accent-2); }

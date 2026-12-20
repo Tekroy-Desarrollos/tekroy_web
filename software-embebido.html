@@ -177,7 +177,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=59">
+<link rel="stylesheet" href="styles.css?v=60">
+<script src="analytics.js?v=1" defer></script>
 </head>
 <body>
 
@@ -209,7 +210,7 @@
 <main>
 
 <!-- HERO -->
-<section class="edu-hero">
+<section id="hero" class="edu-hero">
   <div class="wrap">
     <nav class="crumbs" aria-label="Ruta de navegación">
       <a href="index.html">Inicio</a> <span aria-hidden="true">/</span>
@@ -226,7 +227,7 @@
 </section>
 
 <!-- PROBLEMA -->
-<section class="intro">
+<section id="problema" class="intro">
   <div class="wrap">
     <div class="bezel intro-art" data-reveal><div class="bezel-inner">
       <img src="assets/Productos/Controlador_Factor_Digital_REV_1_4_600_600.webp" width="600" height="414" alt="Controlador electrónico digital con firmware desarrollado por Tekroy" fetchpriority="high">
@@ -241,7 +242,7 @@
 </section>
 
 <!-- QUÉ INCLUYE -->
-<section class="services">
+<section id="que-incluye" class="services">
   <div class="wrap">
     <div class="services-head" data-reveal>
       <span class="eyebrow">Qué incluye</span>
@@ -279,7 +280,7 @@
 </section>
 
 <!-- VERSIONADO -->
-<section class="intro versionado">
+<section id="versionado" class="intro versionado">
   <div class="wrap">
     <div class="svc-problema" data-reveal>
       <span class="eyebrow">Versionado</span>
@@ -317,7 +318,7 @@
 </section>
 
 <!-- APLICACIONES -->
-<section class="lines">
+<section id="aplicaciones" class="lines">
   <div class="wrap">
     <div class="lines-head" data-reveal>
       <span class="eyebrow">Casos típicos</span>
@@ -345,7 +346,7 @@
 </section>
 
 <!-- PREGUNTAS FRECUENTES -->
-<section class="faq">
+<section id="preguntas-frecuentes" class="faq">
   <div class="wrap">
     <div class="clients-head" data-reveal>
       <span class="eyebrow">FAQ</span>
@@ -373,7 +374,7 @@
 </section>
 
 <!-- OTROS SERVICIOS -->
-<section class="svc-more">
+<section id="otros-servicios" class="svc-more">
   <div class="wrap">
     <div class="clients-head" data-reveal>
       <span class="eyebrow">Seguir viendo</span>
@@ -428,7 +429,7 @@
         <div class="field"><label for="fs-mensaje">Mensaje</label><textarea id="fs-mensaje" name="mensaje" placeholder="Cuéntanos sobre tu proyecto" required></textarea></div>
         <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
         <button type="submit" class="button">Enviar<span class="icon">↗</span></button>
-        <p class="small muted small-print form-status" role="status" aria-live="polite">Te respondemos a tu correo. También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
+        <p class="small muted small-print form-status" role="status" aria-live="polite">Usamos tus datos solo para responderte (<a href="politica-de-privacidad.html">privacidad</a>). También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
       </div>
     </form>
     </div>
@@ -452,6 +453,7 @@
       <a href="index.html#partners">Partners</a>
       <a href="fondos-corfo-anid.html">Fondos e I+D</a>
       <a href="educacion.html">Educación</a>
+      <a href="politica-de-privacidad.html">Privacidad</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>
     <p class="f-contact"><a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a><span aria-hidden="true">·</span>Lunes a viernes, 9:00–17:30</p>
@@ -459,6 +461,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=19"></script>
+<script src="script.js?v=20"></script>
 </body>
 </html>

@@ -27,7 +27,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=59">
+<link rel="stylesheet" href="styles.css?v=60">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1359">
 <meta property="og:image:height" content="1019">
@@ -71,6 +71,7 @@
   ]
 }
 </script>
+<script src="analytics.js?v=1" defer></script>
 </head>
 <body>
 
@@ -102,7 +103,7 @@
 <main>
 
 <!-- HERO -->
-<section class="edu-hero">
+<section id="hero" class="edu-hero">
   <div class="wrap">
     <div data-reveal>
       <span class="eyebrow">Educación</span>
@@ -113,7 +114,7 @@
 </section>
 
 <!-- ALIANZA -->
-<section class="edu-partner">
+<section id="alianza" class="edu-partner">
   <div class="wrap">
     <div class="edu-partner-row" data-reveal>
       <img src="assets/Logos_Partners/global_logo_naranja.png" alt="Global Chile Electrónica">
@@ -123,7 +124,7 @@
 </section>
 
 <!-- TEMÁTICAS -->
-<section class="services">
+<section id="tematicas" class="services">
   <div class="wrap">
     <div class="services-head" data-reveal>
       <span class="eyebrow">Qué enseñamos</span>
@@ -161,7 +162,7 @@
 </section>
 
 <!-- GALERÍA -->
-<section class="edu-gallery">
+<section id="galeria" class="edu-gallery">
   <div class="wrap">
     <div class="clients-head" data-reveal>
       <span class="eyebrow">Charlas y talleres</span>
@@ -215,7 +216,7 @@
         <div class="field"><label for="fe-mensaje">Mensaje</label><textarea id="fe-mensaje" name="mensaje" placeholder="Cuéntanos qué actividad te interesa" required></textarea></div>
         <div class="hp" aria-hidden="true"><label>No completar <input type="text" name="sitio_web" tabindex="-1" autocomplete="off"></label></div>
         <button type="submit" class="button">Enviar<span class="icon">↗</span></button>
-        <p class="small muted small-print form-status" role="status" aria-live="polite">Te respondemos a tu correo. También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
+        <p class="small muted small-print form-status" role="status" aria-live="polite">Usamos tus datos solo para responderte (<a href="politica-de-privacidad.html">privacidad</a>). También puedes escribirnos a <a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a>.</p>
       </div>
     </form>
     </div>
@@ -240,6 +241,7 @@
       <a href="index.html#partners">Partners</a>
       <a href="fondos-corfo-anid.html">Fondos e I+D</a>
       <a href="educacion.html">Educación</a>
+      <a href="politica-de-privacidad.html">Privacidad</a>
       <a href="index.html#contacto">Contacto</a>
     </nav>
     <p class="f-contact"><a href="mailto:contacto@tekroy.cl">contacto@tekroy.cl</a><span aria-hidden="true">·</span>Lunes a viernes, 9:00–17:30</p>
@@ -247,6 +249,6 @@
   </div>
 </footer>
 
-<script src="script.js?v=19"></script>
+<script src="script.js?v=20"></script>
 </body>
 </html>

@@ -137,8 +137,10 @@
         inner.append(h, p);
         inner.setAttribute('role', 'status');
 
-        window.dataLayer = window.dataLayer || [];
-        window.dataLayer.push({ event: 'generate_lead', form_id: form.id, tipo: datos.get('tipo') || '', etapa: datos.get('etapa') || '' });
+        if (window.tkTrack) window.tkTrack('generate_lead', {
+          form_id: form.id, subject: asunto,
+          organization_type: datos.get('tipo') || '', project_stage: datos.get('etapa') || '',
+        });
       } catch (err) {
         if (boton) { boton.disabled = false; boton.innerHTML = textoBoton; }
         if (status) {
@@ -148,6 +150,7 @@
           status.append(a, '.');
           status.classList.add('is-error');
         }
+        if (window.tkTrack) window.tkTrack('form_fallback', { form_id: form.id, subject: asunto });
         window.location.href = mailtoDe(form, asunto);
       }
     });
