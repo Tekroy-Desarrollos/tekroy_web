@@ -3,6 +3,13 @@ ErrorDocument 404 /404.html
 
 RewriteEngine On
 
+# Direcciones de spam heredadas del sitio anterior (antes de oct. 2026):
+# responden 410 "eliminada" para que Google las saque del índice.
+ErrorDocument 410 /404.html
+RewriteCond %{QUERY_STRING} (^|&)x=[0-9]+ [OR]
+RewriteCond %{QUERY_STRING} (productSearch|pictureSearch) [NC]
+RewriteRule ^ - [G,L]
+
 # www.tekroy.cl → tekroy.cl (evita contenido duplicado)
 RewriteCond %{HTTP_HOST} ^www\.tekroy\.cl$ [NC]
 RewriteRule ^(.*)$ https://tekroy.cl/$1 [R=301,L]
