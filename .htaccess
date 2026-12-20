@@ -14,6 +14,23 @@ RewriteRule ^ - [G,L]
 RewriteCond %{HTTP_HOST} ^www\.tekroy\.cl$ [NC]
 RewriteRule ^(.*)$ https://tekroy.cl/$1 [R=301,L]
 
+# Agentes de IA: la home anuncia su versión en Markdown (llms.txt) y la entrega
+# si la piden con "Accept: text/markdown". Esa respuesta no se guarda en caché,
+# para que el CDN nunca se la muestre a un navegador.
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^(index\.html)?$ /llms.txt [E=TK_MD:1,L]
+RewriteRule ^(index\.html)?$ - [E=TK_HOME:1]
+
+<IfModule mod_headers.c>
+  Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"llms.txt\"" env=TK_HOME
+  Header append Vary Accept env=TK_HOME
+  Header set Cache-Control "no-store" env=REDIRECT_TK_MD
+  Header append Vary Accept env=REDIRECT_TK_MD
+</IfModule>
+<Files "llms.txt">
+  ForceType "text/markdown; charset=utf-8"
+</Files>
+
 # Caché del navegador: CSS y JS llevan ?v= en cada cambio, así que pueden guardarse más tiempo
 <IfModule mod_expires.c>
   ExpiresActive On
