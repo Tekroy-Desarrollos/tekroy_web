@@ -163,8 +163,10 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
   max-width: 56rem;
   width: 100%;
 }
-.topbar .wordmark { display: flex; align-items: center; margin-right: auto; }
-.topbar .wordmark img { height: 17px; width: auto; display: block; }
+.topbar .wordmark { display: flex; align-items: center; margin-right: auto; flex-shrink: 0; }
+.topbar .wordmark img { height: 17px; width: auto; max-width: none; flex-shrink: 0; object-fit: contain; display: block; }
+@media (max-width: 380px) { .topbar .wordmark img { height: 15px; } }
+@media (max-width: 340px) { .topbar .button .icon { display: none; } }
 .topbar nav { display: flex; gap: 26px; }
 .topbar nav a { font-size: var(--step-small); color: var(--muted); transition: color var(--t-hover) ease; }
 .topbar nav a:hover { color: var(--ink); }
@@ -196,6 +198,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 @media (max-width: 42em) {
   .topbar nav { display: none; }
   .nav-toggle { display: flex; }
+  .topbar { gap: 10px; padding-left: 18px; }
 }
 
 /* ---------- buttons ---------- */
