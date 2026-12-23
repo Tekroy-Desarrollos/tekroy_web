@@ -24,15 +24,18 @@
 
   --margin: clamp(20px, 4vw, 64px);
   --radius-shell: 2rem;
-  --radius-core: 1.625rem;
+  --radius-card: 1.5rem;
   --radius-pill: 999px;
 
-  --shadow-soft: 0 2px 4px rgba(20,24,27,0.03), 0 12px 24px rgba(20,24,27,0.05), 0 32px 64px rgba(20,24,27,0.05);
+  /* Sombra única de tarjeta: suave en reposo, el doble de intensa al pasar el mouse */
+  --shadow-card: 2px 4px 12px rgba(0,0,0,0.08);
+  --shadow-card-hover: 2px 4px 16px rgba(0,0,0,0.16);
   --shadow-float: 0 8px 30px rgba(20,24,27,0.10);
 
   --ease: cubic-bezier(0.32, 0.72, 0, 1);
   --t-press: 160ms;
   --t-hover: 220ms;
+  --t-card: 300ms;
 }
 
 *, *::before, *::after { box-sizing: border-box; }
@@ -77,77 +80,38 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 }
 
 /* sobre fondo gris la etiqueta (mismo gris) era invisible y el texto parecía sangrado */
-.lines .eyebrow, .svc-more .eyebrow { background: #ffffff; }
+.lines .eyebrow, .svc-more .eyebrow, .edu-gallery .eyebrow { background: #ffffff; }
 
 .wrap { max-width: 78rem; margin-inline: auto; padding-inline: var(--margin); }
 
-/* ---------- double-bezel ---------- */
+/* ---------- tarjeta ----------
+   Una sola superficie blanca, sin marco ni borde: la separa del fondo solo la sombra. */
 .bezel {
-  background: var(--shell);
-  border-radius: var(--radius-shell);
-  padding: 8px;
-  box-shadow: var(--shadow-soft);
+  background: var(--surface);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
 }
 .bezel-inner {
-  background: var(--surface);
-  border-radius: var(--radius-core);
-  box-shadow: inset 0 1px 1px rgba(255,255,255,0.6), inset 0 0 0 1px rgba(20,24,27,0.04);
+  border-radius: inherit;
   height: 100%;
   display: flex;
   flex-direction: column;
 }
 
-/* ---------- interactive card hover ---------- */
+/* ---------- hover de tarjetas ----------
+   Se usa la propiedad "scale" y no "transform" porque [data-reveal] ya ocupa transform. */
 @media (hover: hover) and (pointer: fine) {
-  .bento > .bezel, .lines-grid > .bezel, .c-card, .p-card, .t-card {
-    position: relative;
-    transition: transform var(--t-hover) var(--ease), background var(--t-hover) ease;
+  .bento > .bezel, .lines-grid > .bezel, .stat-tile, .spec-card, .ind-tile, .edu-photo, .c-card, .p-card, .t-card {
+    transition: box-shadow var(--t-card) ease, scale var(--t-card) ease, background-color var(--t-card) ease;
   }
-  .bento > .bezel::before, .lines-grid > .bezel::before, .c-card::before {
-    content: "";
-    position: absolute;
-    inset: -16px;
-    border-radius: inherit;
-    background: radial-gradient(circle, #5aa9f2 0%, #3685cf 60%, transparent 100%);
-    filter: blur(26px);
-    opacity: 0;
-    z-index: -1;
-    pointer-events: none;
-    transition: opacity var(--t-hover) var(--ease);
+  .bento > .bezel:hover, .lines-grid > .bezel:hover, .stat-tile:hover, .spec-card:hover, .ind-tile:hover, .edu-photo:hover, .c-card:hover, .p-card:hover, .t-card:hover {
+    box-shadow: var(--shadow-card-hover);
+    scale: 1.01;
   }
-  .p-card::before {
-    content: "";
-    position: absolute;
-    top: -16px; left: -16px; right: -16px;
-    height: 280px;
-    border-radius: 20px;
-    background: radial-gradient(ellipse, #5aa9f2 0%, #3685cf 60%, transparent 100%);
-    filter: blur(26px);
-    opacity: 0;
-    z-index: -1;
-    pointer-events: none;
-    transition: opacity var(--t-hover) var(--ease);
-  }
-
-  .bento > .bezel:hover, .lines-grid > .bezel:hover, .c-card:hover, .p-card:hover {
-    transform: translateY(-6px);
-  }
-  .bento > .bezel:hover::before, .lines-grid > .bezel:hover::before, .c-card:hover::before, .p-card:hover::before {
-    opacity: 0.4;
-  }
-  .bento > .bezel:hover, .lines-grid > .bezel:hover, .c-card:hover {
-    box-shadow: 0 20px 40px rgba(29,95,174,0.18);
-  }
-  .p-card:hover .bezel { box-shadow: 0 20px 40px rgba(29,95,174,0.18); }
-  .p-card .bezel img { transition: transform 420ms var(--ease); }
-  .p-card:hover img { transform: scale(1.06); }
-
-  /* hover: solo un borde luminoso alrededor de la tarjeta, sin iluminar su interior */
-  .t-card { transition: transform var(--t-hover) var(--ease), box-shadow var(--t-hover) var(--ease); }
-  .t-card:hover {
-    transform: translateY(-4px);
-    box-shadow: inset 0 1px 0 rgba(255,255,255,0.08), 0 0 0 1px rgba(111,182,255,0.65), 0 0 20px 2px rgba(54,133,207,0.45);
-  }
+  .t-card:hover { background: rgba(255,255,255,0.12); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bezel:hover, .p-card:hover, .t-card:hover { scale: none !important; }
 }
 
 /* ---------- floating nav ---------- */
@@ -233,7 +197,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .hero .lead { margin-top: 20px; }
 .hero .actions { margin-top: 28px; }
 .hero-art { position: relative; height: clamp(500px, 64vw, 720px); width: fit-content; margin-inline: auto; }
-.hero-photo { height: 100%; width: auto; max-width: 100%; display: block; border-radius: var(--radius-core); }
+.hero-photo { height: 100%; width: auto; max-width: 100%; display: block; border-radius: var(--radius-card); }
 .hero-art .card-note { position: absolute; left: -32px; bottom: -24px; width: 230px; z-index: 2; transform: rotate(-3deg); }
 .hero-art .card-note .bezel-inner { padding: 20px; justify-content: center; gap: 4px; }
 .hero-art .card-note .stat { font-family: var(--font-display); font-size: var(--step-card); font-weight: 600; letter-spacing: -0.01em; }
@@ -258,7 +222,13 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .intro-tags span { font-size: 13px; padding: 6px 14px; border-radius: var(--radius-pill); background: var(--shell); color: var(--muted); }
 .intro-art .bezel-inner { padding: 24px; align-items: center; justify-content: center; }
 .intro-art img { width: 100%; height: auto; max-height: 320px; object-fit: contain; }
-.intro-art img.photo { width: 100%; height: 400px; max-height: none; object-fit: cover; object-position: center 65%; border-radius: 14px; }
+.intro-art img.photo { width: 100%; height: 400px; max-height: none; object-fit: cover; object-position: center 65%; border-radius: var(--radius-card); }
+.intro-art .bezel-inner:has(> img.photo) { padding: 0; }
+/* en escritorio la foto llena la tarjeta sin imponer su propio alto */
+@media (min-width: 58.01em) {
+  .intro-art .bezel-inner:has(> img.photo) { position: relative; min-height: 400px; }
+  .intro-art img.photo { position: absolute; inset: 0; height: 100%; }
+}
 @media (max-width: 40em) { .intro-art img.photo { height: 320px; } }
 @media (max-width: 58em) { .intro .wrap { grid-template-columns: 1fr; } .intro-art { order: 2; } }
 
@@ -268,7 +238,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .services-head .lead { max-width: none; }
 .services-title { white-space: nowrap; }
 @media (max-width: 30em) { .services-title { white-space: normal; } }
-.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; }
+.bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 20px; }
 .b-card { padding: 28px; gap: 12px; justify-content: flex-start; }
 .b-card h3 { font-size: var(--step-card); }
 .b-card p { color: var(--muted); max-width: 42ch; }
@@ -303,7 +273,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 /* variante más holgada: 2 columnas, la etiqueta baja de línea si el título no cabe */
 .lines-grid.roomy .l-top { flex-wrap: wrap; row-gap: 10px; }
 .lines-grid.roomy .l-card .badge { white-space: nowrap; }
-@media (min-width: 58.01em) { .lines-grid.roomy { grid-template-columns: repeat(2, 1fr); gap: 24px; } }
+@media (min-width: 58.01em) { .lines-grid.roomy { grid-template-columns: repeat(2, 1fr); gap: 20px; } }
 
 /* ---------- clientes ---------- */
 .clients { padding: clamp(48px, 8vh, 96px) 0; }
@@ -335,10 +305,10 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .services-head .lead, .trust-head .lead { margin-top: 12px; }
 .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .t-card {
-  background: rgba(255,255,255,0.06);
-  border-radius: var(--radius-shell);
-  padding: 24px;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.08);
+  background: rgba(255,255,255,0.08);
+  border-radius: var(--radius-card);
+  padding: 28px;
+  box-shadow: var(--shadow-card);
 }
 .t-card h3 { font-size: var(--step-card); margin-bottom: 8px; color: #ffffff; }
 .t-card p { color: #a9bdd4; }
@@ -399,15 +369,16 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .carousel:hover .carousel-track { animation-play-state: paused; }
 @keyframes carousel-scroll { from { transform: translateX(0); } to { transform: translateX(calc(-1 * var(--loop-dist, 50%))); } }
 
-.p-card { flex: 0 0 320px; transition: opacity var(--t-hover) ease; }
-.p-card .bezel { height: 280px; overflow: hidden; margin-bottom: 14px; }
-.p-card .bezel-inner { padding: 22px; align-items: center; justify-content: center; }
+/* Producto: título y sector arriba, imagen abajo, todo dentro de la misma tarjeta */
+.p-card { flex: 0 0 320px; display: flex; flex-direction: column; padding: 24px; background: var(--surface); border-radius: var(--radius-card); box-shadow: var(--shadow-card); }
+.p-card .bezel { order: 3; height: 250px; margin-top: auto; padding-top: 20px; background: none; border-radius: 0; box-shadow: none; }
+.p-card .bezel-inner { align-items: center; justify-content: center; }
 .p-card img { width: 100%; height: 100%; object-fit: contain; }
-.p-card h3 { font-size: var(--step-body); font-weight: 500; margin-bottom: 6px; }
-.p-tag { display: inline-flex; font-size: 12px; padding: 4px 12px; border-radius: var(--radius-pill); background: var(--shell); color: var(--muted); }
+.p-card h3 { order: 1; font-size: var(--step-card); margin-bottom: 4px; }
+.p-tag { order: 2; font-size: var(--step-small); color: var(--muted); }
 
 .carousel.is-filtered .p-card { display: none; }
-.carousel.is-filtered .p-card.is-match { display: block; }
+.carousel.is-filtered .p-card.is-match { display: flex; }
 
 @media (prefers-reduced-motion: reduce) {
   .carousel { overflow-x: auto; }
@@ -416,7 +387,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 @media (max-width: 58em) {
   .carousel-track { animation-duration: 36s; }
   .p-card { flex-basis: 260px; }
-  .p-card .bezel { height: 220px; }
+  .p-card .bezel { height: 200px; }
 }
 
 /* ---------- contact ---------- */
@@ -533,8 +504,8 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 .faq-list {
   display: flex; flex-direction: column;
   background: var(--surface);
-  border-radius: var(--radius-shell);
-  box-shadow: var(--shadow-soft);
+  border-radius: var(--radius-card);
+  box-shadow: var(--shadow-card);
   overflow: hidden;
 }
 .faq-item { border-bottom: 1px solid var(--line); }
@@ -604,7 +575,7 @@ h1, h2, h3 { font-family: var(--font-display); font-weight: 600; letter-spacing:
 
 /* ---------- motion ---------- */
 @media (prefers-reduced-motion: no-preference) {
-  .js [data-reveal] { opacity: 0; transform: translateY(28px); filter: blur(6px); transition: opacity 900ms var(--ease), transform 900ms var(--ease), filter 900ms var(--ease); }
+  .js [data-reveal] { opacity: 0; transform: translateY(28px); filter: blur(6px); transition: opacity 900ms var(--ease), transform 900ms var(--ease), filter 900ms var(--ease), box-shadow var(--t-card) ease, scale var(--t-card) ease, background-color var(--t-card) ease; }
   .js [data-reveal].is-in { opacity: 1; transform: none; filter: blur(0); }
 }
 

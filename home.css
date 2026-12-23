@@ -18,6 +18,8 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 .sec { padding: clamp(64px, 10vh, 120px) 0; }
 .bg-white { background: var(--surface); }
 .bg-shell { background: var(--shell); }
+/* bandas con tarjetas blancas: gris muy claro para que la sombra se note */
+#industrias, .partner.bg-white { background: var(--bg); }
 /* El ancho se limita en el título y en el lead por separado: "ch" depende del tamaño de fuente,
    así que un max-width en el contenedor (fuente de 17px) dejaba los títulos en ~400px y 3 líneas. */
 .band-head { margin-bottom: clamp(32px, 5vh, 56px); }
@@ -43,7 +45,7 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 .hero-home .actions { margin-top: 30px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 28px; }
 .hero-home-art { position: relative; }
 .hero-home-art .bezel { transform: rotate(1.2deg); }
-.hero-home-art img { width: 100%; aspect-ratio: 4 / 3.2; object-fit: cover; border-radius: var(--radius-core); }
+.hero-home-art img { width: 100%; aspect-ratio: 4 / 3.2; object-fit: cover; border-radius: var(--radius-card); }
 .hero-home-tag {
   position: absolute; left: 22px; bottom: 22px; z-index: 2;
   display: inline-flex; align-items: center; gap: 8px;
@@ -57,7 +59,7 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 
 /* ---------- 2. experiencia: cifras + logos ---------- */
 .proof { padding: clamp(32px, 5vh, 56px) 0 clamp(56px, 8vh, 96px); }
-.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.stat-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .stat-tile .bezel-inner { padding: 22px 24px; gap: 6px; }
 .stat-tile .stat-n { font-family: var(--mono); font-size: clamp(1.6rem, 1.2rem + 1.4vw, 2.4rem); font-weight: 500; letter-spacing: -0.02em; line-height: 1.05; }
 .stat-tile .stat-n.is-text { font-size: clamp(1.15rem, 0.9rem + 0.7vw, 1.6rem); padding-block: 0.45em; white-space: nowrap; }
@@ -106,7 +108,7 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 /* ---------- 5. tecnología propia: fichas técnicas ---------- */
 .spec-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .spec-card .bezel-inner { overflow: hidden; }
-.spec-img { position: relative; aspect-ratio: 1 / 0.82; flex: none; background: var(--bg); }
+.spec-img { position: relative; aspect-ratio: 1 / 0.82; flex: none; }
 .spec-img img { position: absolute; inset: 24px; width: calc(100% - 48px); height: calc(100% - 48px); object-fit: contain; }
 .spec-body { padding: 24px 26px 26px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .spec-body h3 { font-size: var(--step-card); }
@@ -128,13 +130,13 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 /* ---------- 6. industrias ---------- */
 .ind-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .ind-tile .bezel-inner { overflow: hidden; }
-.ind-media { position: relative; aspect-ratio: 1 / 1; flex: none; background: var(--bg); }
-.ind-media img { position: absolute; inset: 28px; width: calc(100% - 56px); height: calc(100% - 56px); object-fit: contain; transition: transform 420ms var(--ease); }
-.ind-body { padding: 20px 22px 24px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+/* mismo orden que el catálogo: texto arriba, producto abajo */
+.ind-media { order: 2; position: relative; aspect-ratio: 1 / 1; flex: none; }
+.ind-media img { position: absolute; inset: 28px; width: calc(100% - 56px); height: calc(100% - 56px); object-fit: contain; }
+.ind-body { padding: 24px 24px 0; display: flex; flex-direction: column; gap: 6px; flex: 1; }
 .ind-body h3 { font-size: var(--step-card); }
 .ind-body p { color: var(--muted); font-size: var(--step-small); }
 .ind-body .text-link { margin-top: auto; padding-top: 12px; }
-@media (hover: hover) and (pointer: fine) { .ind-tile:hover .ind-media img { transform: scale(1.06); } }
 @media (max-width: 70em) { .ind-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 40em) { .ind-grid { grid-template-columns: 1fr; } }
 
@@ -151,7 +153,6 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
 .work.bg-shell { padding-bottom: clamp(88px, 12vh, 136px); }
 .work.bg-shell .filters { background: var(--surface); }
 .work.bg-shell .filters button[aria-pressed="true"] { background: var(--ink); color: #fff; box-shadow: none; }
-.work.bg-shell .p-tag { background: var(--surface); }
 
 /* ---------- 9–10. clientes / alianzas ---------- */
 .clients { padding-bottom: clamp(64px, 10vh, 112px); }
@@ -174,7 +175,7 @@ body.home .eyebrow::before { content: ""; width: 7px; height: 7px; border-radius
   border-radius: var(--radius-shell);
   color: #fff;
   background: linear-gradient(135deg, #0f2a4a 0%, #0a1f38 100%);
-  box-shadow: var(--shadow-soft);
+  box-shadow: var(--shadow-card);
 }
 .closing-panel .eyebrow { background: rgba(255,255,255,0.1); color: #dbe9f7; border-color: rgba(255,255,255,0.16); }
 .closing-panel h2 { color: #fff; font-size: clamp(1.7rem, 1.1rem + 1.4vw, 2.1rem); line-height: 1.1; }
